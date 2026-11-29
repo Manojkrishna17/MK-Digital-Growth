@@ -61,6 +61,7 @@ You can add YouTube or Instagram links by changing a gallery card into an anchor
 All portfolio copy and pricing tiers are in `index.html`. Styling is in `css/style.css`; navigation and gallery filters are in `js/main.js`.
 
 ## Important content notes
+Website deployment test – November 2026
 
 - Campaign results are described as approximate where the user supplied approximate totals.
 - Social screenshots represent different dates / reporting windows. The website labels them as snapshots rather than combining them into one period.
